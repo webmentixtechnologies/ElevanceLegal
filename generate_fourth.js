@@ -52,6 +52,8 @@ html = html
   .replace(/background:\s*#000000\s*!important;/g, 'background: #0D1B36 !important;')
   .replace(/background:\s*rgba\(0,\s*0,\s*0,\s*0\.92\)\s*!important;/g, 'background: rgba(13, 27, 54, 0.94) !important;')
   .replace(/background:\s*rgba\(0,\s*0,\s*0,\s*0\.8\)\s*!important;/g, 'background: rgba(20, 38, 74, 0.88) !important;')
+  .replace(/background:\s*rgba\(10,\s*10,\s*10,\s*0\.78\)\s*!important;/g, 'background: rgba(9, 20, 41, 0.92) !important;')
+  .replace(/background:\s*rgba\(18,\s*18,\s*18,\s*0\.88\)\s*!important;/g, 'background: rgba(27, 50, 92, 0.94) !important;')
   .replace(/box-shadow:\s*0 30px 80px -15px rgba\(0,\s*0,\s*0,\s*0\.95\)\s*!important;/g, 'box-shadow: 0 30px 80px -15px rgba(7, 15, 32, 0.92) !important;')
   .replace(/#00000080/g, '#0D1B3680')
   .replace(/#000000b3/g, '#0D1B36b3')
@@ -97,6 +99,22 @@ const navyOverrideCss = `
   [data-dropdown] > div[style], .site-mobile-drawer {
     background-color: #0D1B36 !important;
     border-color: #264170 !important;
+  }
+  .hairline-grid > div,
+  .hairline-grid > a,
+  .process-card,
+  .regulatory-card {
+    background: #091429 !important;
+    background-color: rgba(9, 20, 41, 0.94) !important;
+    border: 1px solid #264170 !important;
+  }
+  .hairline-grid > div:hover,
+  .hairline-grid > a:hover,
+  .process-card:hover,
+  .regulatory-card:hover {
+    background: #1B325C !important;
+    background-color: rgba(27, 50, 92, 0.95) !important;
+    border-color: #3B5B94 !important;
   }
   footer {
     background-color: #091429 !important;
